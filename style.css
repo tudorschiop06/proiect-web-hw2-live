@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9e9e9;
+    padding: 20px;
+    line-height: 1.6; 
+    max-width: 1000px; /* centreaza pe mijloc */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* tipografie  */
+h1, h2, h3 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+/*navigare*/
+nav {
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 50px; /* bara rotunda */
+}
+nav ul {
+    margin: 0;
+    padding: 0; 
+    list-style: none; 
+}
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*continut*/
+main {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    border-radius: 8px;
+    max-width: 1000px; 
+    margin-left: auto; 
+    margin-right: auto;
+}
+
+section {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+/*formular*/
+fieldset {  
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+form div {
+    padding-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;      
+    padding: 10px;     
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* stil buton */
+button[type="submit"] {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="submit"]:hover {
+    background-color: #555;
+}
+
+/* tabel */
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+/* cerinta: descendant selector*/
+table tbody td {
+    color: #333;
+}
+
+/* cerinta: nth-child  */
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* footer */
+footer {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 30px;
+    color: #777;
+}
+
+/* buton skip */
+.skip-link {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #333;    
+    color: white;    
+    text-decoration: none;
+    border-radius: 20px; /* il face rotund */
+    margin-bottom: 15px;
+}
+
+.skip-link:hover {
+    background: #555; 
+}
